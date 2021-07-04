@@ -21,5 +21,7 @@ Valid password should contain:
 
 The photos presented to the user are 9 random photos (of bigger bank), so every user has different photos.
 The user should press few photos and remember the order.
+
+
 For example: "Fish", "Yahoo", "Fish". 
 (Notice: A photo can be chosen more than once).
