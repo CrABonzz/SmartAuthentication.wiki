@@ -30,7 +30,7 @@ This authentication way is unique for the reason should remember small amount of
 In this screen, the user presented with one big picture, and should choose few dots.
 The user presses the screen in places he will remember.
 
-https://github.com/CrABonzz/SmartAuthentication/blob/main/RunningExamples/Register/pixels_screen.PNG
+![](https://github.com/CrABonzz/SmartAuthentication/blob/main/RunningExamples/Register/pixels_screen.PNG)
 
 I store small circle around every chosen dot, and obviously not the pixel directly.
 This way, the next the time tries to login, even if he pressed in the same place (but a little bit to right/left), I will pass it.
