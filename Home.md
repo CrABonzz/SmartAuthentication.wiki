@@ -1,1 +1,1 @@
-Welcome to the SmartAuthentication wiki!
+Read the pages presenting the software
