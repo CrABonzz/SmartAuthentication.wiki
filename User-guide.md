@@ -53,3 +53,15 @@ For example,
 8. Hit the register key and that's it:
 
 ![](https://github.com/CrABonzz/SmartAuthentication/blob/main/RunningExamples/Register/register_success.PNG)
+
+9. Now you have registered user, and you want to test it, so close the register window (unless you want to add another user).
+Enter the login page, and fill the user and email
+
+![](https://github.com/CrABonzz/SmartAuthentication/blob/main/RunningExamples/Login/login_fields.PNG)
+
+10. Enter only the text password
+
+![](https://github.com/CrABonzz/SmartAuthentication/blob/main/RunningExamples/Login/text_password.PNG)
+
+11. Then you'll get to every one of the graphical password the user has registered to. Enter the valid the password in each round and that's it. You'll git "Login Success" popup.
+
