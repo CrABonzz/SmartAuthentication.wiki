@@ -34,3 +34,22 @@ The order of the photos you pressed is the password.
 5. After you pressed, the "Finished" button below will show you how many presses you did.
 
 ![](https://github.com/CrABonzz/SmartAuthentication/blob/main/RunningExamples/Register/photo_grid_screen_finished.PNG)
+
+6. Then you'll get to the "Pixel" password page,
+
+![](https://github.com/CrABonzz/SmartAuthentication/blob/main/RunningExamples/Register/pixels_screen.PNG)
+
+Press some dots on the screen, those dots will be your password.
+
+7. Then you'll get to the "Draw lines" password page:
+
+![](https://github.com/CrABonzz/SmartAuthentication/blob/main/RunningExamples/Register/draw_screen_empty.PNG)
+
+Press some cube, and then move the lines to more cubes and press it in order to pin point.
+For example,
+
+![](https://github.com/CrABonzz/SmartAuthentication/blob/main/RunningExamples/Register/draw_screen_lines.PNG)
+
+8. Hit the register key and that's it:
+
+![](https://github.com/CrABonzz/SmartAuthentication/blob/main/RunningExamples/Register/register_success.PNG)
