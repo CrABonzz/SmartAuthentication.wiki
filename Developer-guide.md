@@ -1,3 +1,16 @@
-Here I'll present you some internal of the code
+Here I'll present you some internal of the code.
 
-# TODO: randomness, json, extendable, salt, hash, blocked, email
+## Security notes
+### Hashing & Salt
+* The passwords are hashed using SHA512.
+* The hashing repeats large numbers of iterations.
+* The passwords are also salted with random salt, different for every user.
+
+### Blocking
+On many failed login attempts, the user gets
+* Notified by mail
+* Blocked
+
+## Internal code
+* The GUI is using PythonQT, which isn't very beautiful, but pretty simple to understand.
+* The passwords file is a json file.
