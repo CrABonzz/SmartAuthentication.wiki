@@ -1,4 +1,4 @@
-Here I'll present you some internal of the code.
+Here I'll present you some internals of the code.
 
 ## Security notes
 ### Hashing & Salt
