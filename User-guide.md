@@ -9,6 +9,7 @@ The first screen you'll see is:
 
 ![](https://github.com/CrABonzz/SmartAuthentication/blob/main/RunningExamples/main.PNG)
 
+## Register and login
 Since you don't have registered user, please add one:
 1. Fill the user, email and password fields:
 
@@ -65,3 +66,10 @@ Enter the login page, and fill the user and email
 
 11. Then you'll get to every one of the graphical password the user has registered to. Enter the valid the password in each round and that's it. You'll git "Login Success" popup.
 
+## More code flows
+* If you failed entering right password, you'll get invalid password pop-up.
+You can close it, and try again.
+* On entering wrong username or email, there is a pop-up indicating that the user doesn't exist.
+I don't tell the user which one is wrong, to prevent attacks.
+* There are restrictions on the text password, presented here: [Authentication-methods](https://github.com/CrABonzz/SmartAuthentication/wiki/Authentication-methods)
+* On many failed attempts, the user is blocked and an email is sent to the user's mail.
