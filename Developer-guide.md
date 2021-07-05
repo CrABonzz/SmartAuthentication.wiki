@@ -11,6 +11,11 @@ On many failed login attempts, the user gets
 * Notified by mail
 * Blocked
 
-## Internal code
+### Internal code
 * The GUI is using PythonQT, which isn't very beautiful, but pretty simple to understand.
-* The passwords file is a json file.
+* The passwords file is a json file, instead of some random bits.
+
+### Future development
+The interface for adding another authentication method is pretty simple.
+On thinking of new graphical password, one can add another checkbox.
+Look at the issues page in order to help developing this pilot.
