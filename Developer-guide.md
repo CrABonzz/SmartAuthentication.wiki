@@ -23,3 +23,9 @@ On many failed login attempts, the user gets
 The interface for adding another authentication method is pretty simple.
 On thinking of new graphical password, one can add another checkbox.
 Look at the issues page in order to help developing this pilot.
+
+# Pilot
+## This is only a pilot
+Of course this is not a complete tool. What I wanted to achieve is pilot for graphical password feeling.
+There are some pitfalls in this software, for example that the passwords file is stored on the user computer.
+In a real tool the passwords will be stored on some server, and the user will interact with the server.
