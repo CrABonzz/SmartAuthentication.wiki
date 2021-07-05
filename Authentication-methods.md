@@ -5,8 +5,14 @@ The user registers with
 * Email (Should be valid email regex)
 * Passwords
 
-I thought about many graphical passwords. The main advantage of this passwords is that they use other part of your brain. 
+Multi-Factor passwords are integral part of our authentication methods nowadays.
+The main way is sending the user some random number to his personal phone.
+
+Another approach is graphical passwords. The main advantage of this passwords is that they use other part of your brain. 
 The user needs to remember some photos, or regions inside image, or draw some shape.
+The main disadvantage is that can be hard to remember many of those to many applications.
+
+I wrote a pilot where the user can interact with some of those graphical password, so we get the feeling of this kind of authentication. 
 
 
 # Passwords
