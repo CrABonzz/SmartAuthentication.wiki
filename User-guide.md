@@ -4,10 +4,12 @@
 3. Run main.py
 4. Enjoy the GUI
 
-# Running examples:
+# Running examples
 The first screen you'll see is:
 
 ![](https://github.com/CrABonzz/SmartAuthentication/blob/main/RunningExamples/main.PNG)
+
+I'll show now the main flow, in the end I'll talk about some other flows that can occuer.
 
 ## Register and login
 Since you don't have registered user, please add one:
