@@ -11,6 +11,10 @@ On many failed login attempts, the user gets
 * Notified by mail
 * Blocked
 
+### Check input
+* The user password strength is checked
+* The user's email validity is check (email regex). 
+
 ### Internal code
 * The GUI is using PythonQT, which isn't very beautiful, but pretty simple to understand.
 * The passwords file is a json file, instead of some random bits.
