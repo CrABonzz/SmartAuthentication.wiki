@@ -75,3 +75,5 @@ You can close it, and try again.
 I don't tell the user which one is wrong, to prevent attacks.
 * There are restrictions on the text password, presented here: [Authentication-methods](https://github.com/CrABonzz/SmartAuthentication/wiki/Authentication-methods)
 * On many failed attempts, the user is blocked and an email is sent to the user's mail.
+* On entering invalid password (not satisfying all the requirements), the user is asked to enter stronger password.
+* On entering invalid email address (not satisfying the right regex), the user is asked to enter valid email.
