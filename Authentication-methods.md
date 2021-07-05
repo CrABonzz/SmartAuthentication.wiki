@@ -5,6 +5,10 @@ The user registers with
 * Email (Should be valid email regex)
 * Passwords
 
+I thought about many graphical passwords. The main advantage of this passwords is that they use other part of your brain. 
+The user needs to remember some photos, or regions inside image, or draw some shape.
+
+
 # Passwords
 ## 1. Text password
 This is the default authentication way and chosen by-default.
