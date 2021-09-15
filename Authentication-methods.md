@@ -2,7 +2,7 @@ I will present you the implemented ways to authenticate a user.
 The user registers with
 # User 
 * User name (no restrictions)
-* Email (Should be valid email regex)
+* Email (should be valid email regex)
 * Passwords
 
 Multi-Factor passwords are integral part of our authentication methods nowadays.
